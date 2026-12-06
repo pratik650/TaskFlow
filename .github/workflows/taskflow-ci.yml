@@ -16,6 +16,17 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        
+      - name: Verify repository checkout
+        run: |
+          echo "Current working directory:"
+          pwd
+
+          echo "Repository files:"
+          ls -la
+
       - name: Welcome message
         run: echo "Hello! TaskFlow GitHub Actions is working."
 
