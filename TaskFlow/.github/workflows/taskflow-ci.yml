@@ -1,0 +1,31 @@
+
+name: TaskFlow CI
+
+# Events that trigger this workflow
+on:
+  push:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+# Jobs executed by this workflow
+jobs:
+  first-ci-job:
+    name: First CI Job
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Welcome message
+        run: echo "Hello! TaskFlow GitHub Actions is working."
+
+      - name: Display repository information
+        run: |
+          echo "Repository: $GITHUB_REPOSITORY"
+          echo "Branch: $GITHUB_REF_NAME"
+          echo "Workflow: $GITHUB_WORKFLOW"
+
+      - name: Display runner information
+        run: |
+          echo "Operating System:"
+          uname -a
