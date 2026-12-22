@@ -757,4 +757,6 @@ Built as an end-to-end engineering project combining full-stack development, AWS
 
 ---
 
-\<p align="center">   \<strong>TaskFlow — Build. Deploy. Automate. Scale.\</strong> \</p>
+<p align="center">
+  <strong>TaskFlow — Build. Deploy. Automate. Scale.</strong>
+</p>
