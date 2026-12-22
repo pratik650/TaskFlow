@@ -1,7 +1,5 @@
 # TaskFlow — Cloud-Native Task & Project Management Platform
 
-# TaskFlow — Cloud-Native Task & Project Management Platform
-
 <p align="center">
   <strong>A Full-Stack Application | AWS Cloud Infrastructure | Docker | Terraform | CI/CD Automation</strong>
 </p>
