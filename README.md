@@ -18,10 +18,6 @@
 
 ## Overview
 
----
-
-## Overview
-
 **TaskFlow** is a full-stack, cloud-native task and project management platform built to demonstrate the integration of modern application development with real-world cloud infrastructure and DevOps practices.
 
 The application provides a centralized interface for managing projects and tasks, while its backend exposes RESTful APIs and persists application data in PostgreSQL.
