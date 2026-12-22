@@ -1,8 +1,24 @@
 # TaskFlow — Cloud-Native Task & Project Management Platform
 
-\<p align="center">   \<strong>A Full-Stack Application | AWS Cloud Infrastructure | Docker | Terraform | CI/CD Automation\</strong> \</p>
+# TaskFlow — Cloud-Native Task & Project Management Platform
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Frontend-Next.js-black?logo=next.js](https://img.shields.io/badge/Frontend-Next.js-black?logo=next.js)" />   \<img src="[https://img.shields.io/badge/Backend-Flask-000000?logo=flask](https://img.shields.io/badge/Backend-Flask-000000?logo=flask)" />   \<img src="[https://img.shields.io/badge/Database-PostgreSQL-4169E1?logo=postgresql](https://img.shields.io/badge/Database-PostgreSQL-4169E1?logo=postgresql)" />   \<img src="[https://img.shields.io/badge/Container-Docker-2496ED?logo=docker](https://img.shields.io/badge/Container-Docker-2496ED?logo=docker)" />   \<img src="[https://img.shields.io/badge/Cloud-AWS-FF9900?logo=amazonaws](https://img.shields.io/badge/Cloud-AWS-FF9900?logo=amazonaws)" />   \<img src="[https://img.shields.io/badge/IaC-Terraform-844FBA?logo=terraform](https://img.shields.io/badge/IaC-Terraform-844FBA?logo=terraform)" />   \<img src="[https://img.shields.io/badge/CI%2FCD-GitHub_Actions-2088FF?logo=githubactions](https://img.shields.io/badge/CI%2FCD-GitHub_Actions-2088FF?logo=githubactions)" /> \</p>
+<p align="center">
+  <strong>A Full-Stack Application | AWS Cloud Infrastructure | Docker | Terraform | CI/CD Automation</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Frontend-Next.js-black?logo=next.js" />
+  <img src="https://img.shields.io/badge/Backend-Flask-000000?logo=flask" />
+  <img src="https://img.shields.io/badge/Database-PostgreSQL-4169E1?logo=postgresql" />
+  <img src="https://img.shields.io/badge/Container-Docker-2496ED?logo=docker" />
+  <img src="https://img.shields.io/badge/Cloud-AWS-FF9900?logo=amazonaws" />
+  <img src="https://img.shields.io/badge/IaC-Terraform-844FBA?logo=terraform" />
+  <img src="https://img.shields.io/badge/CI%2FCD-GitHub_Actions-2088FF?logo=githubactions" />
+</p>
+
+---
+
+## Overview
 
 ---
 
